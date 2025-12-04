@@ -278,14 +278,10 @@ private static final int THREAD_DUMP_INTERVAL_SECONDS = 60;  // Dump frequency
 ```
 src/main/java/com/threadbenchmark/
 ├── ThreadProfiler.java              # Main profiler with thread dumps
-├── workload/
-│   ├── DataGenerator.java           # Generates large binary test files
-│   ├── ComplexCalculation.java      # CPU + I/O + lock workload
-│   └── ContentionSimulator.java     # Pure lock contention scenarios
-├── config/
-│   └── DatabaseConfig.java          # HikariCP connection pool
-└── service/
-    └── PostgreSQLQueryService.java  # Database query execution
+└── workload/
+    ├── DataGenerator.java           # Generates large binary test files
+    ├── ComplexCalculation.java      # CPU + I/O + lock workload
+    └── ContentionSimulator.java     # Pure lock contention scenarios
 ```
 
 ---

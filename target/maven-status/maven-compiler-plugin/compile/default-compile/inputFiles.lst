@@ -1,14 +1,4 @@
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/service/TradeMetadataService.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/config/DatabaseConfig.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/ThreadProfiler.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/DatabaseConnectionTest.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/ThreadComparisonRunner.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/workload/DataGenerator.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/model/Trade.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/util/CSVDataGenerator.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/model/PnLCalculation.java
 /Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/workload/ComplexCalculation.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/service/TradeCSVProcessor.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/service/PostgreSQLQueryService.java
-/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/ThreadDumpAnalyzer.java
+/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/ThreadProfiler.java
+/Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/workload/DataGenerator.java
 /Users/chobev/Technical/CascadeProjects/windsurf-project/src/main/java/com/threadbenchmark/workload/ContentionSimulator.java
